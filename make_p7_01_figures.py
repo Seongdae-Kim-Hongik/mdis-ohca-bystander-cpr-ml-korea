@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """
-Generate 4 Publication-Grade 300-DPI PNG + Vector PDF Figures for P7-1 (Academic Emergency Medicine)
+Generate 4 Publication-Grade 300-DPI PNG + Vector PDF Figures for P7-1
 Eye-QC v2: Zero overlaps, generous margins, clean legends outside data regions.
 """
 import os

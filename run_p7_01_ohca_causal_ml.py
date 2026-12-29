@@ -3,7 +3,6 @@
 """
 P7-1: Heterogeneous Survival & Neurological Benefits of Bystander CPR and Explainable ML
 Spatial-Fairness Calibration Across 17 Years of Out-of-Hospital Cardiac Arrest in Korea (2008-2024)
-Target Journal: Academic Emergency Medicine (Wiley · SCIE Q1 · $0 APC · Double-Blind)
 Author: Seongdae Kim, PhD (Sole Author)
 """
 import os, sys, json, warnings
